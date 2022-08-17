@@ -7,3 +7,7 @@
 -> push change and build automatically (only main/master branch)  
 `#heroku open`  
 -> open the browser with the URL we built  
+
+# 2022/08/18
+passport: [passportjs.org](https://www.passportjs.org/packages/)
+google dev: [console.cloud.google.com](https://console.cloud.google.com/)
