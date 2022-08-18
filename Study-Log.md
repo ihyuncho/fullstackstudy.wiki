@@ -8,6 +8,18 @@
 `#heroku open`  
 -> open the browser with the URL we built  
 
-# 2022/08/18
+# 2022/08/17
 passport: [passportjs.org](https://www.passportjs.org/packages/)    
 google dev: [console.cloud.google.com](https://console.cloud.google.com/)
+
+# 2022/08/18
+### redirect URI: security 목적으로 google dev center에 지정되어 있음. 만약 URL의 redirectURI가 지정된 주소와 다르다면 에러 발생 - 후킹 방지   
+![image](https://user-images.githubusercontent.com/82439363/185433813-dc4e1589-9a8a-4c4e-aa52-14feeaa38cdd.png)
+
+### auth 후 code와 함께 Redirect 됨  
+http://localhost:5000/auth/google/callback?code=4%2F0AdQt8qipL1evk3MQWyiVBDVQeDeD198ByeNxJlVPXYzYdabbf8xuX_0h3Ez7Ayce-_vPRQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent
+
+### Nodemon: dev 모드로 index.js를 수정할 때마다 새로 빌드해줌
+* package.json의 script의 "dev" 섹션에 추가해줌
+* `#npm run dev`
+
