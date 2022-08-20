@@ -48,4 +48,4 @@ const ( Schema } = mongoose; //exactly same with uppers: take schema object from
 * skip a lecture for deep dive between cookie and passport..  
 
 ### heroku env
-app > config vars
+heroku.com > app > config vars => match with env in prod.js
