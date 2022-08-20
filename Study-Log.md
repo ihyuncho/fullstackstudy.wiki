@@ -24,3 +24,23 @@ http://localhost:5000/auth/google/callback?code=4%2F0AdQt8qipL1evk3MQWyiVBDVQeDe
 * package.json의 script의 "dev" 섹션에 추가해줌
 * `#npm run dev`
 
+# 2022/08/20  
+Cookie based authentication: json 토큰 같은 대체방법도 많음  
+google profile: google이 유저에 부여한 불변의 ID가 있음-> 이걸 구별자로 이용하기 위해 저장해야함  
+
+### Mongo DB
+* DB instance > collections > records (distinguished)   
+* SQL같은 DB와는 다르게 각각 다른 properties/key 를 가질 수 있음   
+* With Mongoose: Model Class <-> Collection, Model Instance <-> one individual record  
+mongodb+srv://IhyunCho:<password>@cluster0.ihnfnwy.mongodb.net/?retryWrites=true&w=majority   
+* mongodb: https://cloud.mongodb.com/v2/63008c4948ff9e2b3a831c78#security/database/users  
+
+### 문법  
+const Schema = mongoose.Schema;  
+const ( Schema } = mongoose; //exactly same with uppers: take schema object from mongoose  
+
+### add user
+![image](https://user-images.githubusercontent.com/82439363/185736016-dfea6cf9-2e6e-47be-9e0c-5ef2dad05561.png)
+
+![image](https://user-images.githubusercontent.com/82439363/185735996-4943b4bc-d080-4878-b1a8-7efcd9504edb.png)
+
