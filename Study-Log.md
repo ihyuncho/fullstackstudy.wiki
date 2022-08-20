@@ -45,4 +45,7 @@ const ( Schema } = mongoose; //exactly same with uppers: take schema object from
 ![image](https://user-images.githubusercontent.com/82439363/185735996-4943b4bc-d080-4878-b1a8-7efcd9504edb.png)  
 
 ### cookie session
-* skip a lecture for deep dive between cookie and passport..
+* skip a lecture for deep dive between cookie and passport..  
+
+### heroku env
+app > config vars
