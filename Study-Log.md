@@ -47,5 +47,12 @@ const ( Schema } = mongoose; //exactly same with uppers: take schema object from
 ### cookie session
 * skip a lecture for deep dive between cookie and passport..  
 
-### heroku env
-heroku.com > app > config vars => match with env in prod.js
+### heroku
+* env: heroku.com > app > config vars => match with env in prod.js
+* proxy problem: "proxy: true" 옵션을 googlestrategy 에 추가함
+![image](https://user-images.githubusercontent.com/82439363/185802089-1d097a33-16cd-402f-908f-c71bf9574424.png)
+
+
+# 2022/08/21  
+* create react app: https://github.com/facebook/create-react-app   
+* prod때는 create react app을 안쓰고 public assets을 씀.. (configuration에 신경쓰지 않아도 됨)
