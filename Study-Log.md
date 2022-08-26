@@ -56,3 +56,41 @@ const ( Schema } = mongoose; //exactly same with uppers: take schema object from
 # 2022/08/21  
 * create react app: https://github.com/facebook/create-react-app   
 * prod때는 create react app을 안쓰고 public assets을 씀.. (configuration에 신경쓰지 않아도 됨)
+
+# 2022/08/24  
+fetch request : destination "https://rallycoding.herokuapp.com/api/music_albums" didn't work   
+
+`
+function fetchAlbums() {
+    fetch('https://rallycoding.herokuapp.com/api/music_albums')
+    .then(res => res.json())
+    .then(json => console.log(json));
+}
+
+fetchAlbums();
+`   
+Use async & await  
+`
+async function fetchAlbums() {
+    const res = await fetch('https://rallycoding.herokuapp.com/api/music_albums')
+    const json = await res.json()
+
+    console.log(json);
+}
+fetchAlbums();
+`  
+
+* 2nd arg of render function : from public/index.html >> id 부분  
+`ReactDOM.render(<App />, document.querySelector('#root'));`  
+![image](https://user-images.githubusercontent.com/82439363/186362266-cff48d6b-263e-46d8-988e-0f5c4200e724.png)  
+
+* Route search: 기본적으로는 포함되어있는지 여부를 파악함  
+`<Route path = "/" component={Landing} />`  
+"/surveys" 의 경우, "/"를 포함하고 있기 때문에 Landing component까지 화면에 보여지게 됨.  
+-> use "exact" 옵션 `<Route exact={true} path = "/" component={Landing} />` or 그냥 "exact" 사용해도 true로 간주됨  
+
+* materialize:   
+https://materializecss.com/  
+https://mui.com/
+
+
