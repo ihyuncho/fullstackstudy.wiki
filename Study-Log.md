@@ -93,4 +93,6 @@ fetchAlbums();
 https://materializecss.com/  
 https://mui.com/
 
+payload > data
+![image](https://user-images.githubusercontent.com/82439363/186905448-a33e3a3c-7f3d-48c6-b34d-61cbf5742182.png)
 
