@@ -104,12 +104,16 @@ Dashboard > developer mode > API keys
 * stripe key 관련 문제: frontend에서는 config 폴더를 사용할 수 없음. frontend는 ES2015 이라서(?import 사용) <-> server는 common js module(require 사용)  
 https://github.com/facebook/create-react-app/blob/main/docusaurus/docs/adding-custom-environment-variables.md  
 
-*environment variable  
+* environment variable  
 Devtool > sources > bundle.js > stripekey가 실제 값으로 바뀌어있음  
 ![image](https://user-images.githubusercontent.com/82439363/186945472-97a6af0b-09a7-401d-bf55-044b8362f0e6.png)  
 
-*Network error check  
+* Network error check  
 Devtool > Network > Filter XHR  
-![image](https://user-images.githubusercontent.com/82439363/186950074-ec93f953-943e-4be7-b147-18568bd8cd5c.png)
+![image](https://user-images.githubusercontent.com/82439363/186950074-ec93f953-943e-4be7-b147-18568bd8cd5c.png)  
 
+-> Create Charge: https://stripe.com/docs/api/charges/create?lang=node  
+![image](https://user-images.githubusercontent.com/82439363/186952468-071d8a00-e3e0-46a9-b945-dfad4b2414bd.png)  
 
+* body-parser to parse 'req': https://www.npmjs.com/package/body-parser  
+* File naming convention: starting with capital -exported as a file(?) / starting with lowercase - exported as a function or class
