@@ -117,3 +117,11 @@ Devtool > Network > Filter XHR
 
 * body-parser to parse 'req': https://www.npmjs.com/package/body-parser  
 * File naming convention: starting with capital -exported as a file(?) / starting with lowercase - exported as a function or class
+
+
+# 8/27  
+* Public assets : used in production mode, instead of create-react-app in dev mode
+`
+cd client  
+npm run build
+`
