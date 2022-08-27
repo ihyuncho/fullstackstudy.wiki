@@ -123,4 +123,6 @@ Devtool > Network > Filter XHR
 * Public assets : used in production mode, instead of create-react-app in dev mode  
 `
 npm run build // executed in client folder
-`
+`  
+* Express server & react router: 어디에 router가 정의되어 있는지가 좌우함.. (eg. /api/stripe <-> /surverys)  
+* heroku deployment-client build 포함: https://devcenter.heroku.com/articles/nodejs-support#customizing-the-build-process  
