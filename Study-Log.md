@@ -120,8 +120,8 @@ Devtool > Network > Filter XHR
 
 
 # 8/27  
-* Public assets : used in production mode, instead of create-react-app in dev mode
+* Public assets : used in production mode, instead of create-react-app in dev mode  
 `
-cd client  
+cd client   
 npm run build
 `
