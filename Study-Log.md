@@ -126,3 +126,11 @@ npm run build // executed in client folder
 `  
 * Express server & react router: 어디에 router가 정의되어 있는지가 좌우함.. (eg. /api/stripe <-> /surverys)  
 * heroku deployment-client build 포함: https://devcenter.heroku.com/articles/nodejs-support#customizing-the-build-process  
+
+# 8/28
+### arch of collection  
+* collections vs sub docu  
+![image](https://user-images.githubusercontent.com/82439363/187065094-52fb182f-25cc-43af-be98-190120af7ce6.png)  
+-> size limit of single record! (4MB): 보통 이메일 주소 하나가 20B 정도임 - 200,000 개가 되면 4MB
+-> user > survey > recipients 구조인 nested collection이 되면, user 별로 20만개 밖에 못보냄
+=> user - survey > recipients로 하나의 survey를 하나의 record로 독립시키는 구조를 사용
